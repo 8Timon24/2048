@@ -1,0 +1,30 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Build 2048 with raylib",
+            "type": "shell",
+            "command": "g++",
+            "args": [
+                "2048_ray.cpp",
+                "-I", "C:/Users/Timon/Desktop/raylib-5.5/include",
+                "-L", "C:/Users/Timon/Desktop/raylib-5.5/lib",
+                "-lraylib",
+                "-lopengl32",
+                "-lgdi32",
+                "-lwinmm",
+                "-luser32",
+                "-lkernel32",
+                "-lshell32",
+                "-lole32",
+                "-o", "2048.exe"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "problemMatcher": ["$gcc"],
+            "detail": "Compile 2048 game with raylib"
+        }
+    ]
+}
